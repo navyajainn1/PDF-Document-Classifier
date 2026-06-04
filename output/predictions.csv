@@ -1,0 +1,12 @@
+pdf_file_name,assigned_category,confidence_score
+Bank_Statement_01.pdf,Bank statement,0.9649
+Business_Report_05.pdf,Report,0.9765
+Invoice_14.pdf,Invoice,0.9674
+Invoice_15.pdf,Invoice,0.9633
+Legal_08.pdf,Legal,0.9771
+Legal_15.pdf,Legal,0.9805
+Medical_09.pdf,Medical,0.9755
+Research_14.pdf,Research,0.8906
+Research_15.pdf,Research,0.9027
+Resume_01.pdf,Resume,0.974
+Resume_03.pdf,Resume,0.9732
